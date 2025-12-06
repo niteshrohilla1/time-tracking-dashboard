@@ -1,0 +1,5 @@
+@import './styles/desgin-tokens.css';
+@import './styles/token-typography.css';
+@import './component/HeaderCard/headerCard.css';
+@import './component/Card/Card.css';
+@import './component/AllCards/AllCards.css';
